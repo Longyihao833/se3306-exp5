@@ -1,0 +1,11 @@
+.git
+.github
+node_modules
+dist
+coverage
+.workbuddy
+.screenshots
+.trae-html-share-packages
+*.md
+*.docx
+*.miora
